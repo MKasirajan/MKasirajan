@@ -12,9 +12,9 @@ Small, readable reference tools that turn the ideas in my posts into code. Each 
 
 | Project | What it does | First release |
 |---|---|---|
-| **cost-per-resolved-case** | Works out what one closed case really costs with AI in the loop, and where the money leaks | 12 Dec 2026 |
-| **pilot-to-production-gates** | Scores an AI pilot against six gates to production and prints a one-page readiness report | 19 Dec 2026 |
-| **llm-gateway-controls** | An offline reference LLM gateway with attribution, budgets, routing, caching and chargeback | 26 Dec 2026 |
+| **cost-per-resolved-case** | Works out what one closed case really costs with AI in the loop, and where the money leaks | 10 Dec 2026 |
+| **pilot-to-production-gates** | Scores an AI pilot against six gates to production and prints a one-page readiness report | 17 Dec 2026 |
+| **llm-gateway-controls** | An offline reference LLM gateway with attribution, budgets, routing, caching and chargeback | 24 Dec 2026 |
 
 ## Earlier work
 
