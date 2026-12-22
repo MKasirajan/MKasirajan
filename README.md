@@ -14,7 +14,7 @@ Small, readable reference tools that turn the ideas in my posts into code. Each 
 |---|---|---|
 | [**cost-per-resolved-case**](https://github.com/MKasirajan/cost-per-resolved-case) | Works out what one closed case really costs with AI in the loop, and where the money leaks | **Released** 10 Dec 2026 (v0.1.0) |
 | [**pilot-to-production-gates**](https://github.com/MKasirajan/pilot-to-production-gates) | Scores an AI pilot against six gates to production and prints a one-page readiness report | **Released** 17 Dec 2026 (v0.1.0) |
-| **llm-gateway-controls** | An offline reference LLM gateway with attribution, budgets, routing, caching and chargeback | 24 Dec 2026 |
+| **llm-gateway-controls** | An offline reference LLM gateway with attribution, budgets, routing, caching and chargeback | 27 Dec 2026 |
 | **genai-unit-economics** | Joins OpenTelemetry GenAI traces to business outcomes: cost per resolved case, leak metrics and a FOCUS-shaped chargeback table | 26 Dec 2026 |
 
 ## Toolbox
