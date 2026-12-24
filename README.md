@@ -16,6 +16,7 @@ Small, readable reference tools that turn the ideas in my posts into code. Each 
 | [**pilot-to-production-gates**](https://github.com/MKasirajan/pilot-to-production-gates) | Scores an AI pilot against six gates to production and prints a one-page readiness report | **Released** 17 Dec 2026 (v0.1.0) |
 | **llm-gateway-controls** | An offline reference LLM gateway with attribution, budgets, routing, caching and chargeback | 27 Dec 2026 |
 | **genai-unit-economics** | Joins OpenTelemetry GenAI traces to business outcomes: cost per resolved case, leak metrics and a FOCUS-shaped chargeback table | 26 Dec 2026 |
+| **genai-semconv-migrate** | Moves GenAI telemetry, Collector configs and dashboards to OpenTelemetry semantic-conventions-genai v0.1.0, building on Weaver | 12 Jan 2027 |
 
 ## Toolbox
 
