@@ -1,6 +1,6 @@
 # Kasirajan Mahalingam
 
-AI/ML architect for banks and insurers. I work on the decisions that sit between an AI pilot and a platform a whole organisation can rely on: what to standardise, what to build or buy, what it costs to run, and how to keep it accountable once it's live.
+AI/ML architect for large enterprises in regulated, high-volume industries: financial services, insurance, travel and the public sector. I work on the decisions that sit between an AI pilot and a platform a whole organisation can rely on: what to standardise, what to build or buy, what it costs to run, and how to keep it accountable once it's live.
 
 - **Now:** Technical Architect, Machine Learning, on enterprise GenAI and agentic platforms on Google Cloud (Vertex AI, ADK, Agent Engine, GKE) for regulated industries.
 - **Before:** 10+ years in geospatial AI and GIS, across government, logistics and development-sector work.
